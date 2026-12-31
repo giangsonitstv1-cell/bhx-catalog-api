@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Thịt ba rọi heo",
+    "unit": "kg",
+    "price": 145000,
+    "category": "Thịt, cá, trứng, hải sản",
+    "source": "bachhoaxanh.com"
+  },
+  {
+    "name": "Ức gà phi lê tươi",
+    "unit": "kg",
+    "price": 89000,
+    "category": "Thịt, cá, trứng, hải sản",
+    "source": "bachhoaxanh.com"
+  },
+  {
+    "name": "Trứng gà tươi hộp 10 quả",
+    "unit": "hộp",
+    "price": 32000,
+    "category": "Thịt, cá, trứng, hải sản",
+    "source": "bachhoaxanh.com"
+  },
+  {
+    "name": "Rau cải ngọt",
+    "unit": "gói 500g",
+    "price": 14000,
+    "category": "Rau, củ, nấm, trái cây",
+    "source": "bachhoaxanh.com"
+  },
+  {
+    "name": "Cà chua Đà Lạt",
+    "unit": "kg",
+    "price": 28000,
+    "category": "Rau, củ, nấm, trái cây",
+    "source": "bachhoaxanh.com"
+  },
+  {
+    "name": "Sữa tươi Vinamilk 100% không đường",
+    "unit": "lốc 4 hộp",
+    "price": 33000,
+    "category": "Sữa các loại",
+    "source": "bachhoaxanh.com"
+  },
+  {
+    "name": "Nước suối Aquafina 500ml",
+    "unit": "chai",
+    "price": 5000,
+    "category": "Bia, nước ngọt, đồ uống",
+    "source": "bachhoaxanh.com"
+  },
+  {
+    "name": "Mì Hảo Hảo tôm chua cay",
+    "unit": "gói",
+    "price": 4500,
+    "category": "Mì, miến, cháo, phở",
+    "source": "bachhoaxanh.com"
+  },
+  {
+    "name": "Nước mắm Nam Ngư 750ml",
+    "unit": "chai",
+    "price": 46000,
+    "category": "Dầu ăn, nước chấm, gia vị",
+    "source": "bachhoaxanh.com"
+  },
+  {
+    "name": "Dầu ăn Neptune Light 1L",
+    "unit": "chai",
+    "price": 54000,
+    "category": "Dầu ăn, nước chấm, gia vị",
+    "source": "bachhoaxanh.com"
+  },
+  {
+    "name": "Gạo thơm ST25 túi 5kg",
+    "unit": "túi",
+    "price": 165000,
+    "category": "Gạo, bột, đồ khô",
+    "source": "bachhoaxanh.com"
+  },
+  {
+    "name": "Nước rửa chén Sunlight chanh 3.6kg",
+    "unit": "can",
+    "price": 98000,
+    "category": "Vệ sinh nhà cửa",
+    "source": "bachhoaxanh.com"
+  }
+]
